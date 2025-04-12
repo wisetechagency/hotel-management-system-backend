@@ -133,20 +133,20 @@ class ChangePasswordViewSet(viewsets.GenericViewSet):
         
         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
 
-# class UserProfileView(APIView):
+class UserProfileView(APIView):
 
-#     def get(self, request):
-#         user = request.user
-#         serializer = serializers.CustomUserSerializer(user)
-#         return Response(serializer.data)
+    def get(self, request):
+        user = request.user
+        serializer = serializers.CustomUserSerializer(user)
+        return Response(serializer.data)
 
-#     def put(self, request):
-#         user = request.user 
-#         serializer = serializers.CustomUserSerializer(user, data=request.data, partial=True)  # partial=True allows partial updates
-#         if serializer.is_valid():
-#             serializer.save()
-#             return Response(serializer.data)
-#         return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
+    def put(self, request):
+        user = request.user 
+        serializer = serializers.CustomUserSerializer(user, data=request.data, partial=True)  # partial=True allows partial updates
+        if serializer.is_valid():
+            serializer.save()
+            return Response(serializer.data)
+        return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)
     
 
 from rest_framework import viewsets

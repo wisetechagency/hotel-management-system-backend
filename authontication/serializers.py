@@ -72,11 +72,11 @@ class UserSerializer(serializers.ModelSerializer):
         representation['email'] = instance.email
         return representation
 
-# # serializers.py
-# from rest_framework import serializers
-# from .models import CustomUser
+# serializers.py
+from rest_framework import serializers
+from .models import CustomUser
 
-# class CustomUserSerializer(serializers.ModelSerializer):
-#     class Meta:
-#         model = CustomUser
-#         fields = '__all__'
+class CustomUserSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = CustomUser
+        fields = '__all__'
