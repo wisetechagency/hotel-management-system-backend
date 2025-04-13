@@ -37,8 +37,7 @@ class Room(models.Model):
 class Amenity(models.Model):
     name = models.CharField(max_length=100)
     description = models.TextField(blank=True)
-    icon = models.CharField(max_length=50, blank=True, help_text=_("Bootstrap icon name"))
-    
+   
     class Meta:
         verbose_name_plural = "Amenities"
     
