@@ -38,7 +38,7 @@ CORS_ALLOWED_ORIGINS = [
 ]
 ALLOWED_HOSTS = ['.vercel.app','127.0.0.1', 'localhost']
 
-ALLOWED_HOSTS = []
+
 
 REST_FRAMEWORK = {
     'DEFAULT_RENDERER_CLASSES': [
