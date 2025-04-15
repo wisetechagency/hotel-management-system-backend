@@ -125,7 +125,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'postgres',
         'USER': 'postgres.gpjqhzbcaissxwxnvsym',
-        'PASSWORD': 'verselmarks@',
+        'PASSWORD': env('PASSWORD'),
         'HOST': 'aws-0-ap-southeast-1.pooler.supabase.com',
         'PORT': '6543'
     }
